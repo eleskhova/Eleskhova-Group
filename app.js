@@ -588,7 +588,7 @@ function pageAcademy() {
       <div>
         <span class="badge">ELESKHOVA ACADEMY</span>
         <h1 class="serif" style="font-size:clamp(28px,4.2vw,48px);line-height:.97;margin:16px 0 0">Skills that deploy.<br>Training that works.</h1>
-        <p style="margin-top:16px;color:var(--slate-600);line-height:1.7">Accredited courses. Founder BCom final year. SAMTRAC Intro done. Facilitator certified. Grade B &amp; A Security certified. Armed Response certified. Assessor/Moderator in progress. PSIRA Business &amp; Academy E-C, A-B in progress.</p>
+        <p style="margin-top:16px;color:var(--slate-600);line-height:1.7">Practical, non-accredited courses. Founder BCom final year. SAMTRAC Intro done. Facilitator certified. Grade B &amp; A Security certified. Armed Response certified. Assessor/Moderator in progress. PSIRA Business &amp; Academy E-C, A-B in progress.</p>
         <div style="margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:12px">
           ${ACADEMY_COURSES.map(c => `<div class="card" style="display:flex;gap:12px;align-items:center;padding:16px"><div style="width:36px;height:36px;border-radius:10px;background:var(--tint);color:var(--blue-dark);display:flex;align-items:center;justify-content:center;flex-shrink:0">${icon(c.i, 18)}</div><div style="font-weight:500;font-size:13.5px;line-height:1.3">${c.t}</div></div>`).join('')}
         </div>
